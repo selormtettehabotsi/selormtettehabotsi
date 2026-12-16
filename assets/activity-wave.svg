@@ -69,20 +69,20 @@
   <line x1="35" y1="190" x2="815" y2="190" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
 
   <!-- Filled Area Wave -->
-  <path d="M35 165 Q 87.5 165 140 165 Q 200 165 260 142 Q 320 142 380 102 Q 440 102 500 70 Q 560 70 620 87 Q 717.5 87 815 113 L815 190 L35 190 Z" fill="url(#waveGrad)"/>
+  <path d="M35 165 Q 87.5 165 140 165 Q 200 165 260 144 Q 320 144 380 94 Q 440 94 500 70 Q 560 70 620 81 Q 717.5 81 815 115 L815 190 L35 190 Z" fill="url(#waveGrad)"/>
 
   <!-- Wave Stroke -->
-  <path class="activity-path" d="M35 165 Q 87.5 165 140 165 Q 200 165 260 142 Q 320 142 380 102 Q 440 102 500 70 Q 560 70 620 87 Q 717.5 87 815 113" stroke="url(#strokeGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <path class="activity-path" d="M35 165 Q 87.5 165 140 165 Q 200 165 260 144 Q 320 144 380 94 Q 440 94 500 70 Q 560 70 620 81 Q 717.5 81 815 115" stroke="url(#strokeGrad)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
 
   <!-- Key Activity Data Nodes -->
   <g class="pulse-dot-anim">
     <circle cx="35" cy="165" r="4" fill="#38bdf8"/>
     <circle cx="140" cy="165" r="4" fill="#818cf8"/>
-    <circle cx="260" cy="142" r="4" fill="#38bdf8"/>
-    <circle cx="380" cy="102" r="4" fill="#818cf8"/>
+    <circle cx="260" cy="144" r="4" fill="#38bdf8"/>
+    <circle cx="380" cy="94" r="4" fill="#818cf8"/>
     <circle cx="500" cy="70" r="4" fill="#38bdf8"/>
-    <circle cx="620" cy="87" r="4" fill="#818cf8"/>
-    <circle cx="815" cy="113" r="4" fill="#38bdf8"/>
+    <circle cx="620" cy="81" r="4" fill="#818cf8"/>
+    <circle cx="815" cy="115" r="4" fill="#38bdf8"/>
   </g>
 
   <!-- Moving Radar Scanner Line -->
