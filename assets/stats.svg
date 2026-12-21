@@ -58,7 +58,7 @@
   <g transform="translate(24, 104)">
     <polygon points="7,4 8.8,8.2 13.3,8.6 9.8,11.6 10.9,16 7,13.6 3.1,16 4.2,11.6 0.7,8.6 5.2,8.2" fill="none" stroke="#f1e05a" stroke-width="1.2"/>
     <text x="22" y="15" fill="#c9d1d9" font-family="'Fira Code', Consolas, monospace" font-size="12">Total Stars Earned:</text>
-    <text x="210" y="15" fill="#f0f6fc" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="600">4</text>
+    <text x="210" y="15" fill="#f0f6fc" font-family="'Fira Code', Consolas, monospace" font-size="12" font-weight="600">5</text>
   </g>
 
   <!-- Metric 4: Pull Requests -->
