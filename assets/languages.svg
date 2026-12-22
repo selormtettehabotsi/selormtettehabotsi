@@ -26,18 +26,18 @@
   <g transform="translate(32, 48)" class="bar-progress" style="transform-origin: 32px 48px;">
     <!-- Background track -->
     <rect x="0" y="0" width="786" height="10" rx="5" fill="#21262d"/>
-    <!-- Python (38.5%) -->
-    <rect x="0" y="0" width="303" height="10" rx="5" fill="#3572A5"/>
-    <!-- TypeScript (31.7%) -->
-    <rect x="303" y="0" width="249" height="10" fill="#3178c6"/>
+    <!-- Python (38.4%) -->
+    <rect x="0" y="0" width="302" height="10" rx="5" fill="#3572A5"/>
+    <!-- TypeScript (31.6%) -->
+    <rect x="302" y="0" width="248" height="10" fill="#3178c6"/>
     <!-- JavaScript (18.3%) -->
-    <rect x="552" y="0" width="144" height="10" fill="#f1e05a"/>
+    <rect x="550" y="0" width="144" height="10" fill="#f1e05a"/>
     <!-- CSS (4.3%) -->
-    <rect x="696" y="0" width="34" height="10" fill="#563d7c"/>
+    <rect x="694" y="0" width="33" height="10" fill="#563d7c"/>
     <!-- HTML (2.0%) -->
-    <rect x="730" y="0" width="16" height="10" fill="#e34c26"/>
+    <rect x="727" y="0" width="16" height="10" fill="#e34c26"/>
     <!-- Dockerfile (1.8%) -->
-    <rect x="746" y="0" width="14" height="10" rx="5" fill="#384d54"/>
+    <rect x="743" y="0" width="14" height="10" rx="5" fill="#384d54"/>
   </g>
 
   <!-- Language Details Grid -->
@@ -45,13 +45,13 @@
   <g transform="translate(32, 90)">
     <circle cx="6" cy="6" r="5" fill="#3572A5"/>
     <text x="20" y="10" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Python</text>
-    <text x="110" y="10" fill="#8b949e" font-family="'Fira Code', monospace" font-size="12">38.5%</text>
+    <text x="110" y="10" fill="#8b949e" font-family="'Fira Code', monospace" font-size="12">38.4%</text>
   </g>
   <!-- TypeScript -->
   <g transform="translate(290, 90)">
     <circle cx="6" cy="6" r="5" fill="#3178c6"/>
     <text x="20" y="10" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">TypeScript</text>
-    <text x="120" y="10" fill="#8b949e" font-family="'Fira Code', monospace" font-size="12">31.7%</text>
+    <text x="120" y="10" fill="#8b949e" font-family="'Fira Code', monospace" font-size="12">31.6%</text>
   </g>
   <!-- JavaScript -->
   <g transform="translate(560, 90)">
